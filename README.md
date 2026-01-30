@@ -8,7 +8,7 @@ This website is ideal for restaurant presentation, digital menus, and frontend p
 ---
 
 ## 🌐 Live Preview
-Open `index.html` in any modern web browser to view the website.
+(https://chowdhury-yeamin.github.io/Savory-Haven-Restaurant/)
 
 ---
 
